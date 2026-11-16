@@ -1,6 +1,6 @@
 # pi-gemini-prompt-fix
 
-A minimal, zero-dependency extension for [pi](https://github.com/earendil-works/pi-coding-agent) (`@earendil-works/pi-coding-agent` 1.5.2+) that rewrites the outgoing system prompt only when the active model ID matches `MODEL_ID_PATTERN` (default `/gemini/i`), avoiding upstream HTTP 429 errors when forwarding Gemini requests through AxonHub to Antigravity.
+A minimal, zero-dependency extension for [pi](https://github.com/earendil-works/pi) (`@earendil-works/pi-coding-agent`, tested on 1.5.2) that rewrites the outgoing system prompt only when the active model ID matches `MODEL_ID_PATTERN` (default `/gemini/i`), avoiding upstream HTTP 429 errors when forwarding Gemini requests through AxonHub to Antigravity.
 
 ## What it does
 
@@ -15,9 +15,14 @@ Non-matching models receive the original system prompt untouched. Switching mode
 
 ## Installation
 
+Choose **one** of the two installation methods below (do not use both at the same time):
+
 ### Option 1: Install as a Pi package
 
+If you previously placed a standalone copy at `~/.pi/agent/extensions/gemini-prompt.ts`, remove it first so the same extension is not loaded twice:
+
 ```bash
+rm -f ~/.pi/agent/extensions/gemini-prompt.ts
 pi install git:github.com/aromaw/pi-gemini-prompt-fix
 ```
 
