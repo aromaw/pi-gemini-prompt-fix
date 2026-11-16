@@ -1,0 +1,17 @@
+{
+  "name": "pi-gemini-prompt-fix",
+  "version": "1.0.0",
+  "description": "Rewrite pi system prompt for Gemini models to prevent upstream HTTP 429 via AxonHub/Antigravity.",
+  "keywords": ["pi-package"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aromaw/pi-gemini-prompt-fix.git"
+  },
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions/gemini-prompt.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
