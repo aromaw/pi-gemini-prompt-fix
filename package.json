@@ -7,7 +7,7 @@
     "type": "git",
     "url": "https://github.com/aromaw/pi-gemini-prompt-fix.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "pi": {
     "extensions": ["./extensions/gemini-prompt.ts"]
   },
